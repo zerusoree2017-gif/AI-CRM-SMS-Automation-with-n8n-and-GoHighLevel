@@ -40,8 +40,6 @@ Reviewed and tested the configured workflow to check its operation.
 
 ## Project Screenshots
 
-## Project Screenshots
-
 ### 1. GoHighLevel CRM Setup and SMS Automation Workflow
 ![GoHighLevel CRM Setup and SMS Automation Workflow](GoHighLevel%20CRM%20Setup%20and%20SMS%20Automation%20Workflow.png)
 
@@ -67,10 +65,17 @@ The project demonstrates practical experience in CRM automation, workflow integr
 - Business Process Automation
 - API and SaaS Integrations
 
-## Let's Connect
 
-Need to connect your CRM with automated communication?
+## Upwork Portfolio
 
-I can help organize and configure automation workflows using n8n, GoHighLevel, and API integrations based on your business requirements.
+Explore my completed Upwork projects and client work:
 
-**Let's simplify your business processes through automation.**
+[View My Completed Upwork Projects](https://www.upwork.com/freelancers/~010472b5935fc59690?p=1952349948856664064)
+
+## Connect With Me
+
+- **Upwork:** [View My Freelancer Profile](https://www.upwork.com/freelancers/~010472b5935fc59690)
+- **LinkedIn:** [Connect With Me](https://www.linkedin.com/in/zerihun-abera13/)
+
+Interested in n8n workflow automation, GoHighLevel CRM integration, SMS automation, or business process automation? Let's connect!
+
