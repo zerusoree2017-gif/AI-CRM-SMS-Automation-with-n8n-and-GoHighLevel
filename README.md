@@ -43,7 +43,7 @@ Reviewed and tested the configured workflow to check its operation.
 ## Project Screenshots
 
 ### 1. GoHighLevel CRM Setup and SMS Automation Workflow
-![GoHighLevel CRM Setup](images/01-gohighlevel-crm-setup.png)
+![GoHighLevel CRM Setup and SMS Automation Workflow](GoHighLevel%20CRM%20Setup%20and%20SMS%20Automation%20Workflow.png)
 
 ### 2. n8n Integration for Automated CRM Communication
 ![2 n8n Integration for Automated CRM Communication](2%20n8n%20Integration%20for%20Automated%20CRM%20Communication.png)
