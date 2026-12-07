@@ -51,9 +51,6 @@ Reviewed and tested the configured workflow to check its operation.
 ### 3. SMS Workflow Configuration and Integration
 ![23 SMS Workflow Configuration, Integration and Testing](23%20SMS%20Workflow%20Configuration%2C%20Integration%20and%20Testing.png)
 
-### 4. SMS Workflow Testing and Execution
-![SMS Workflow Testing](images/04-sms-workflow-testing.png)
-
 
 ## Project Outcome
 
