@@ -49,7 +49,7 @@ Reviewed and tested the configured workflow to check its operation.
 ![2 n8n Integration for Automated CRM Communication](2%20n8n%20Integration%20for%20Automated%20CRM%20Communication.png)
 
 ### 3. SMS Workflow Configuration and Integration
-![SMS Workflow Configuration](images/03-sms-workflow-configuration.png)
+![23 SMS Workflow Configuration, Integration and Testing](23%20SMS%20Workflow%20Configuration%2C%20Integration%20and%20Testing.png)
 
 ### 4. SMS Workflow Testing and Execution
 ![SMS Workflow Testing](images/04-sms-workflow-testing.png)
